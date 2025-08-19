@@ -157,7 +157,7 @@ void fetchRollAngleLoop() async {
     try {
       final res = await _client
           .get(
-            Uri.parse('http://192.168.4.1/deviceData'),
+            Uri.parse('http://192.168.4.1/RawAccel'),
             headers: {'Connection': 'keep-alive'},
           )
           .timeout(httpTimeout);
